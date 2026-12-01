@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="সহজ লোন তথ্য ও পেমেন্ট ডেমো">
+<title>সহজ লোন — Smart Finance</title>
+<style>
+:root{--navy:#10243e;--blue:#246bfe;--mint:#e9f8f2;--ink:#182538;--muted:#68778b;--line:#e7edf4}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;background:#f6f8fc;color:var(--ink)}
+header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{max-width:1100px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:850;font-size:21px;color:var(--navy)}.logo span{color:var(--blue)}
+nav a{color:#526176;text-decoration:none;margin-left:22px;font-size:14px}
+.wrap{max-width:1100px;margin:auto;padding:34px 22px}
+.hero{background:linear-gradient(120deg,#10243e,#1d4f86);color:white;border-radius:24px;padding:44px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center;overflow:hidden}
+.eyebrow{color:#b7d1ff;font-size:13px;font-weight:700;letter-spacing:.4px}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.18;margin:13px 0}.hero p{color:#d5e2f2;line-height:1.8;max-width:520px}
+.btn{border:0;border-radius:12px;background:var(--blue);color:white;padding:13px 20px;font-weight:750;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.light{background:white;color:var(--navy);margin-top:8px}.hero-card{background:white;color:var(--ink);padding:24px;border-radius:18px;box-shadow:0 15px 40px #06162a44}
+.hero-card small{color:var(--muted)}.amount{font-size:34px;font-weight:850;color:var(--navy);margin:6px 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}.stat,.panel,.feature{background:white;border:1px solid var(--line);border-radius:17px;padding:20px}.stat b{display:block;font-size:22px;color:var(--navy)}.stat span{color:var(--muted);font-size:13px}
+.section-title{font-size:25px;margin:35px 0 7px;color:var(--navy)}.sub{color:var(--muted);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel h3{margin:0 0 18px}.field{margin:14px 0}.field label{display:block;font-size:14px;font-weight:700;margin-bottom:7px}.field input,.field select{width:100%;padding:12px;border:1px solid #dbe3ed;border-radius:10px;font:inherit;background:#fff}
+.range{width:100%;accent-color:var(--blue)}.calc-result{background:var(--mint);padding:16px;border-radius:12px;margin-top:16px}.calc-result b{font-size:25px;color:#08784b}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature h3{margin:10px 0 6px}.feature p{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+.payments{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pay{border:1px solid var(--line);background:white;border-radius:16px;padding:20px}.pay b{font-size:19px}.pink{color:#d91f63}.orange{color:#e66a16}
+.notice{background:#fff8e8;border:1px solid #f5dfaa;padding:14px 16px;border-radius:12px;color:#72551a;font-size:13px;line-height:1.6;margin-top:18px}
+footer{background:#10243e;color:#d8e3f0;padding:28px 22px;margin-top:40px;text-align:center;font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#0b1b2dcc;z-index:10;align-items:center;justify-content:center;padding:18px}.modalbox{background:white;border-radius:18px;padding:24px;max-width:430px;width:100%}.modalbox h3{margin-top:0}.close{float:right;border:0;background:#edf1f7;border-radius:8px;padding:7px 10px;cursor:pointer}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:27px}.stats,.features{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.payments{grid-template-columns:1fr}nav{display:none}.wrap{padding:22px 16px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">সহজ<span>লোন.</span></div><nav><a href="#calculator">লোন ক্যালকুলেটর</a><a href="#apply">আবেদন</a><a href="#payment">পেমেন্ট</a><a href="#about">আমাদের সম্পর্কে</a></nav><a class="btn" href="#apply">আবেদন করুন</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">SMART FINANCE • DEMO WEBSITE</div><h1>আপনার প্রয়োজন,<br>পরিকল্পিত অর্থায়ন</h1><p>লোনের সম্ভাব্য কিস্তি হিসাব করুন, আবেদন প্রক্রিয়া সম্পর্কে জানুন এবং পেমেন্ট অপশন দেখুন—সব এক জায়গায়।</p><a class="btn light" href="#calculator">কিস্তি হিসাব করুন</a></div>
+<div class="hero-card"><small>নমুনা লোন পরিমাণ</small><div class="amount">৳ ৫০,০০০</div><div style="display:flex;justify-content:space-between;color:#68778b;font-size:13px"><span>সহজ আবেদন</span><b style="color:#08784b">ডেমো</b></div><hr style="border:0;border-top:1px solid #e7edf4;margin:16px 0"><small>এই সাইটে কোনো বাস্তব ঋণ অনুমোদন বা অর্থ লেনদেন হয় না।</small></div>
+</section>
+<div class="stats"><div class="stat"><b>২৪/৭</b><span>তথ্য দেখা যাবে</span></div><div class="stat"><b>সহজ</b><span>কিস্তি হিসাব</span></div><div class="stat"><b>নিরাপদ</b><span>ডেমো অভিজ্ঞতা</span></div></div>
+<section id="calculator"><h2 class="section-title">লোন ক্যালকুলেটর</h2><p class="sub">নমুনা সুদের হার ধরে আনুমানিক মাসিক কিস্তি দেখুন।</p>
+<div class="panel">
+<div class="grid">
+<div class="field"><label for="loan">লোনের পরিমাণ: <strong id="loanLabel">৳ ৫০,০০০</strong></label><input class="range" id="loan" type="range" min="5000" max="200000" step="5000" value="50000"></div>
+<div class="field"><label for="months">মেয়াদ</label><select id="months"><option value="3">৩ মাস</option><option value="6" selected>৬ মাস</option><option value="9">৯ মাস</option><option value="12">১২ মাস</option><option value="18">১৮ মাস</option><option value="24">২৪ মাস</option></select></div>
+</div>
+<div class="calc-result"><span>আনুমানিক মাসিক কিস্তি</span><br><b id="emi">৳ ৮,৭০৬</b><div id="total" style="font-size:13px;color:#426b5b;margin-top:5px">মোট পরিশোধ: ৳ ৫২,২৩৬ (নমুনা হিসাব)</div></div>
+<p style="font-size:12px;color:#758397">শুধু শিক্ষামূলক উদাহরণ: মাসিক ১.৫% হ্রাসমান ব্যালেন্স ধরে হিসাব। প্রকৃত হার, ফি ও শর্ত ঋণদাতা নির্ধারণ করেন।</p>
+</div></section>
+<section id="apply"><h2 class="section-title">লোনের জন্য আবেদন</h2><p class="sub">এটি শুধু ফর্মের ডেমো—তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয় না।</p>
+<div class="panel"><form id="demoForm"><div class="grid">
+<div class="field"><label>আপনার নাম</label><input required placeholder="নাম লিখুন"></div>
+<div class="field"><label>মোবাইল নম্বর</label><input required inputmode="tel" placeholder="01XXXXXXXXX" pattern="01[0-9]{9}"></div>
+<div class="field"><label>কত টাকা প্রয়োজন?</label><input type="number" min="5000" max="200000" required placeholder="যেমন ৩০০০০"></div>
+<div class="field"><label>কত মাসের জন্য?</label><select><option>৩ মাস</option><option>৬ মাস</option><option>১২ মাস</option><option>২৪ মাস</option></select></div>
+</div><button class="btn" type="submit">ডেমো আবেদন জমা দিন</button></form></div></section>
+<section id="payment"><h2 class="section-title">পেমেন্ট অপশন</h2><p class="sub">bKash ও Nagad-এর জন্য পেমেন্ট ইন্টিগ্রেশন প্রস্তুত করার জায়গা।</p>
+<div class="payments"><div class="pay"><b class="pink">bKash</b><p style="color:#68778b;font-size:14px">অনুমোদিত মার্চেন্ট পেমেন্ট গেটওয়ে যুক্ত হলে এখানে পেমেন্ট করা যাবে।</p><button class="btn" onclick="paymentDemo('bKash')">bKash ডেমো</button></div>
+<div class="pay"><b class="orange">Nagad</b><p style="color:#68778b;font-size:14px">অনুমোদিত মার্চেন্ট পেমেন্ট গেটওয়ে যুক্ত হলে এখানে পেমেন্ট করা যাবে।</p><button class="btn" onclick="paymentDemo('Nagad')">Nagad ডেমো</button></div></div>
+<div class="notice"><b>গুরুত্বপূর্ণ:</b> এখানে কোনো আসল পেমেন্ট নেওয়া হয় না। কখনোই গ্রাহকের PIN, OTP বা পাসওয়ার্ড ওয়েবসাইটে চাইবেন না। বাস্তব পেমেন্টের জন্য সংশ্লিষ্ট প্রতিষ্ঠানের অনুমোদিত মার্চেন্ট অ্যাকাউন্ট ও অফিসিয়াল API ব্যবহার করতে হবে।</div>
+</section>
+<section id="about"><h2 class="section-title">কেন সহজলোন?</h2><p class="sub">পরিষ্কার তথ্য, সহজ হিসাব এবং মোবাইল-ফ্রেন্ডলি অভিজ্ঞতা।</p><div class="features">
+<div class="feature"><div>📊</div><h3>সহজ হিসাব</h3><p>লোনের পরিমাণ ও মেয়াদ বদলে আনুমানিক কিস্তি দেখুন।</p></div>
+<div class="feature"><div>📱</div><h3>মোবাইল উপযোগী</h3><p>ফোন, ট্যাবলেট ও কম্পিউটারে ব্যবহার করা যায়।</p></div>
+<div class="feature"><div>🔐</div><h3>নিরাপত্তা সচেতন</h3><p>ডেমো ফর্মে কোনো ব্যক্তিগত তথ্য সার্ভারে পাঠানো হয় না।</p></div>
+</div></section>
+</main>
+
+<section id="contact">
+<h2 class="section-title">যোগাযোগ ও সহায়তা</h2>
+<p class="sub">প্রশ্ন থাকলে SMS পাঠান অথবা Live Chat ডেমো ব্যবহার করুন।</p>
+<div class="payments">
+  <div class="pay">
+    <b>✉️ SMS যোগাযোগ</b>
+    <p style="color:#68778b;font-size:14px">আপনার ফোনের SMS অ্যাপ খুলে আমাদের কাছে বার্তা লিখুন। নম্বর যুক্ত করতে সাইটের মালিককে যোগাযোগ নম্বর বসাতে হবে।</p>
+    <a class="btn" href="sms:?body=সহজলোন%20ওয়েবসাইট%20সম্পর্কে%20জানতে%20চাই">SMS পাঠান</a>
+  </div>
+  <div class="pay">
+    <b>💬 Live Chat</b>
+    <p style="color:#68778b;font-size:14px">নিচের Chat বাটনে চাপ দিয়ে একটি মেসেজ লিখে দেখতে পারবেন। এটি এখন ডেমো; বাস্তব চ্যাটের জন্য সার্ভিস সংযোগ করতে হবে।</p>
+    <button class="btn" onclick="toggleChat(true)">Live Chat খুলুন</button>
+  </div>
+</div>
+<div class="notice">গুরুত্বপূর্ণ: এই ডেমো চ্যাটে পাঠানো মেসেজ কোনো সার্ভারে যায় না বা সংরক্ষিত হয় না। বাস্তব SMS-এর জন্য SMS provider/API এবং Live Chat-এর জন্য chat service বা backend যুক্ত করতে হবে।</div>
+</section>
+
+<footer>© ২০২৬ সহজলোন — ডেমো ওয়েবসাইট। এটি কোনো ব্যাংক বা আর্থিক প্রতিষ্ঠানের সেবা নয়।</footer>
+
+<button id="chatLauncher" aria-label="Live Chat খুলুন" onclick="toggleChat(true)" style="position:fixed;right:18px;bottom:18px;z-index:8;border:0;border-radius:30px;background:#246bfe;color:white;padding:14px 19px;font-weight:800;box-shadow:0 8px 25px #10243e44;cursor:pointer">💬 Live Chat</button>
+<div id="chatPanel" style="display:none;position:fixed;right:18px;bottom:78px;width:min(350px,calc(100vw - 36px));height:420px;background:white;border:1px solid #dfe6ef;border-radius:18px;box-shadow:0 15px 45px #10243e33;z-index:9;overflow:hidden">
+  <div style="background:#10243e;color:white;padding:14px 16px;display:flex;justify-content:space-between;align-items:center"><b>সহজলোন সহায়তা</b><button onclick="toggleChat(false)" style="background:#ffffff22;color:white;border:0;border-radius:8px;padding:5px 9px">বন্ধ</button></div>
+  <div id="chatMessages" style="height:300px;overflow:auto;padding:14px;background:#f6f8fc;font-size:14px"><div style="background:white;border:1px solid #e7edf4;border-radius:12px;padding:10px;margin-bottom:9px">স্বাগতম! কীভাবে সাহায্য করতে পারি?</div></div>
+  <form id="chatForm" style="display:flex;gap:7px;padding:10px;border-top:1px solid #e7edf4"><input id="chatInput" required maxlength="300" placeholder="আপনার মেসেজ লিখুন..." style="min-width:0;flex:1;border:1px solid #dbe3ed;border-radius:10px;padding:10px;font:inherit"><button class="btn" style="padding:10px 13px">পাঠান</button></form>
+</div>
+
+<div class="modal" id="modal"><div class="modalbox"><button class="close" onclick="closeModal()">বন্ধ</button><h3 id="modalTitle">ডেমো</h3><p id="modalText" style="line-height:1.7;color:#526176"></p></div></div>
+<script>
+const loan=document.getElementById('loan'), months=document.getElementById('months');
+function money(n){return '৳ '+Math.round(n).toLocaleString('en-IN')}
+function calc(){let p=+loan.value,n=+months.value,r=.015;let emi=p*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);document.getElementById('loanLabel').textContent=money(p);document.getElementById('emi').textContent=money(emi);document.getElementById('total').textContent='মোট পরিশোধ: '+money(emi*n)+' (নমুনা হিসাব)'}
+loan.addEventListener('input',calc);months.addEventListener('change',calc);calc();
+function show(title,msg){document.getElementById('modalTitle').textContent=title;document.getElementById('modalText').textContent=msg;document.getElementById('modal').style.display='flex'}
+function closeModal(){document.getElementById('modal').style.display='none'}
+function paymentDemo(method){show(method+' পেমেন্ট ডেমো','এটি এখনো বাস্তব পেমেন্ট সিস্টেমের সঙ্গে যুক্ত নয়। অনুমোদিত মার্চেন্ট অ্যাকাউন্ট ও অফিসিয়াল API যুক্ত না হওয়া পর্যন্ত কোনো টাকা পাঠাবেন না।')}
+document.getElementById('demoForm').addEventListener('submit',e=>{e.preventDefault();show('ডেমো আবেদন সম্পন্ন','ধন্যবাদ! এটি পরীক্ষামূলক ফর্ম। আপনার তথ্য কোথাও পাঠানো বা সংরক্ষণ করা হয়নি।')});
+
+function toggleChat(open){document.getElementById('chatPanel').style.display=open?'block':'none';}
+document.getElementById('chatForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const input=document.getElementById('chatInput');
+  const box=document.getElementById('chatMessages');
+  const msg=document.createElement('div');
+  msg.textContent=input.value;
+  msg.style.cssText='background:#e8f0ff;border-radius:12px;padding:10px;margin:9px 0 9px auto;max-width:90%;overflow-wrap:anywhere';
+  box.appendChild(msg);
+  const reply=document.createElement('div');
+  reply.textContent='ধন্যবাদ। এটি ডেমো চ্যাট—আপনার মেসেজ কোনো কর্মীর কাছে পৌঁছায়নি।';
+  reply.style.cssText='background:white;border:1px solid #e7edf4;border-radius:12px;padding:10px;margin-bottom:9px;font-size:13px;color:#68778b';
+  box.appendChild(reply);
+  input.value=''; box.scrollTop=box.scrollHeight;
+});
+
+</script>
+</body></html>
